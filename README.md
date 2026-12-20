@@ -13,7 +13,7 @@
 
 J’étudie l’administration système. J’ai découvert Linux par le ricing, en peaufinant mes raccourcis Sway, ma config Waybar et mes menus Rofi. Aujourd’hui, je veux retrouver tout ça dès le premier démarrage après une réinstallation.
 
-En ce moment, je travaille surtout sur les images OCI de Fedora. J’utilise Podman pour les conteneurs et Toolbx pour mes environnements de travail. En parallèle, j’approfondis le réseau et j’explore Terraform et Puppet pour automatiser l’administration de mes machines.
+En ce moment, je travaille surtout sur les images OCI de Fedora. J’utilise Podman pour les conteneurs et Toolbx pour mes environnements de travail. En parallèle, j’approfondis le réseau et j’explore Terraform et Puppet pour automatiser la gestion de mon infra.
 
 <details>
 <summary><b>EN</b> · Read in English</summary>
