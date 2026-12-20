@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="254"
+ viewBox="0 0 864 254" font-family="DejaVu Sans Mono,monospace" fill="#edf2fa">
+<title>Contributions GitHub · 2026-09-21 – 2026-12-13</title>
+<desc>12 weeks, Monday to Sunday. 109 contributions.</desc>
+<rect width="864" height="254" rx="14" fill="#101722"/>
+<rect x="16" y="14" width="832" height="40" rx="8" fill="#172130"/>
+<circle cx="37" cy="34" r="5" fill="#8bd5e6"/>
+<text x="54" y="40" font-size="17">git / contributions</text>
+<text x="828" y="40" text-anchor="end" font-size="16" fill="#bac6d7">21.09.2026 – 13.12.2026</text>
+<path d="M24 205H840 M24 150H840 M24 95H840" stroke="#2c3849" stroke-dasharray="4 5"/>
+<g text-anchor="middle">
+<g>
+<rect x="38" y="135" width="40" height="70" rx="4" fill="#5689a5"/>
+<text x="58" y="125" font-size="17">21</text>
+<text x="58" y="232" font-size="15" fill="#bac6d7">21/09</text>
+</g>
+<g>
+<rect x="106" y="205" width="40" height="0" rx="4" fill="#5689a5"/>
+<text x="126" y="195" font-size="17">0</text>
+<text x="126" y="232" font-size="15" fill="#bac6d7">28/09</text>
+</g>
+<g>
+<rect x="174" y="108" width="40" height="97" rx="4" fill="#5689a5"/>
+<text x="194" y="98" font-size="17">29</text>
+<text x="194" y="232" font-size="15" fill="#bac6d7">05/10</text>
+</g>
+<g>
+<rect x="242" y="205" width="40" height="0" rx="4" fill="#5689a5"/>
+<text x="262" y="195" font-size="17">0</text>
+<text x="262" y="232" font-size="15" fill="#bac6d7">12/10</text>
+</g>
+<g>
+<rect x="310" y="195" width="40" height="10" rx="4" fill="#5689a5"/>
+<text x="330" y="185" font-size="17">3</text>
+<text x="330" y="232" font-size="15" fill="#bac6d7">19/10</text>
+</g>
+<g>
+<rect x="378" y="95" width="40" height="110" rx="4" fill="#5689a5"/>
+<text x="398" y="85" font-size="17">33</text>
+<text x="398" y="232" font-size="15" fill="#bac6d7">26/10</text>
+</g>
+<g>
+<rect x="446" y="192" width="40" height="13" rx="4" fill="#5689a5"/>
+<text x="466" y="182" font-size="17">4</text>
+<text x="466" y="232" font-size="15" fill="#bac6d7">02/11</text>
+</g>
+<g>
+<rect x="514" y="188" width="40" height="17" rx="4" fill="#5689a5"/>
+<text x="534" y="178" font-size="17">5</text>
+<text x="534" y="232" font-size="15" fill="#bac6d7">09/11</text>
+</g>
+<g>
+<rect x="582" y="192" width="40" height="13" rx="4" fill="#5689a5"/>
+<text x="602" y="182" font-size="17">4</text>
+<text x="602" y="232" font-size="15" fill="#bac6d7">16/11</text>
+</g>
+<g>
+<rect x="650" y="205" width="40" height="0" rx="4" fill="#5689a5"/>
+<text x="670" y="195" font-size="17">0</text>
+<text x="670" y="232" font-size="15" fill="#bac6d7">23/11</text>
+</g>
+<g>
+<rect x="718" y="175" width="40" height="30" rx="4" fill="#5689a5"/>
+<text x="738" y="165" font-size="17">9</text>
+<text x="738" y="232" font-size="15" fill="#bac6d7">30/11</text>
+</g>
+<g>
+<rect x="786" y="202" width="40" height="3" rx="4" fill="#8bd5e6"/>
+<text x="806" y="192" font-size="17">1</text>
+<text x="806" y="232" font-size="15" fill="#bac6d7">07/12</text>
+</g>
+</g></svg>

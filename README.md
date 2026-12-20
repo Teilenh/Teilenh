@@ -100,4 +100,4 @@ J’ai récupéré un vieux PC pour en faire mon hôte **Proxmox VE**. J’y fai
 [ci-hugo]: https://img.shields.io/github/actions/workflow/status/Teilenh/Web-CV/hugo.yml?branch=main&style=flat-square&label=Hugo&labelColor=172130
 [git-docs]: https://img.shields.io/github/last-commit/Teilenh/ubiquitous-system?style=flat-square&label=docs&labelColor=172130&color=8bd5e6
 [contributions]: https://github.com/Teilenh?tab=overview
-[activity-chart]: https://ghchart.rshah.org/11667e/Teilenh
+[activity-chart]: ./assets/activity.svg
