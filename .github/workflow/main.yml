@@ -6,7 +6,7 @@ on:
     - cron: '37 6 * * 1'
   push:
     paths:
-      - '.github/workflows/activity.yml'
+      - '.github/workflows/main.yml'
       - '.github/activity.py'
 
 permissions:
