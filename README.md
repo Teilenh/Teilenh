@@ -47,16 +47,16 @@ Je prépare l’intégration de Terraform à mon homelab. Je veux pouvoir recré
 
 | Dépôt · CI / Git | Où j’en suis |
 | --- | --- |
-| [custom-sericea][sericea]<br>[![Build Fedora][ci-fedora]][runs-fedora] | **Développement actif** · Mon image Fedora Sway Atomic (Sericea), basée sur le template uBlue. J’y intègre mes paquets et ma config Sway, Waybar et Rofi. Je l’utilise au quotidien. |
+| [custom-sericea][sericea]<br>[![Build Fedora][ci-fedora]][runs-fedora] | **projet actif** · Mon image Fedora Sway Atomic (Sericea), basée sur le template uBlue. J’y intègre mes paquets et ma config Sway, Waybar et Rofi. Je l’utilise au quotidien. |
 | [tm-server-oci][tm]<br>[![Build Trackmania][ci-tm]][runs-tm] | **En service** · J’ai adapté un Dockerfile en Containerfile pour regrouper le serveur Trackmania 2020, PyPlanet et MariaDB dans une image OCI. Depuis, ça tourne tout seul. |
 | [ubiquitous-system][docs]<br>[![Dernier commit][git-docs]][history] | **Mises à jour ponctuelles** · Mes notes sur Proxmox VE, le stockage et les services que j’héberge. Je les complète au fil des changements. |
-| [Web-CV][cv]<br>[![Déploiement Hugo][ci-hugo]][runs-hugo] | **Terminé** · Mon CV et portfolio sous Hugo. J’y ai repris l’esthétique de mon bureau Linux et une palette inspirée de Nord. |
+| [Web-CV][cv]<br>[![Déploiement Hugo][ci-hugo]][runs-hugo] | **Terminé** · Mon CV et portfolio sous Hugo. J’y ai repris l’esthétique de mon bureau Linux et une palette inspirée du color scheme Nord. |
 
 <a name="ws-lab"></a>
 
 ## `~/homelab`
 
-J’ai récupéré un vieux PC pour en faire mon hôte **Proxmox VE**. J’y fais tourner mes services dans des conteneurs LXC et des VM.
+J’ai récupéré mes ancien PC pour en faire un hôte **Proxmox VE**. J’y fais tourner mes services principalement dans des conteneurs LXC mais aussi des VM.
 
 | Usage | Ce que j’administre |
 | --- | --- |
@@ -73,8 +73,8 @@ J’ai récupéré un vieux PC pour en faire mon hôte **Proxmox VE**. J’y fai
 | --- | --- |
 | Desktop | [custom-sericea][sericea] · Sway · Waybar · Rofi |
 | Laptop | PikaOS (Debian) |
-| Virtualisation | Proxmox VE · KVM · LXC |
-| Conteneurs | Podman · Toolbx · OCI |
+| Virtualisation | Proxmox VE · LXC · KVM |
+| Conteneurs | Podman · Toolbx |
 | Shell & scripts | Zsh · Bash · Python |
 | Autres OS / Other systems | Debian · Alpine Linux · Windows Server |
 
